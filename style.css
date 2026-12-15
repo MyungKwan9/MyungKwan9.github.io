@@ -2298,3 +2298,57 @@ a {
       0 16px 34px rgba(15, 23, 42, 0.08);
   }
 }
+
+/* Recruitment Optimization v1.1 — scoped additions; legacy rules retained */
+.portfolio-home .featured-project-stack { display: grid; gap: 24px; }
+.portfolio-home .project-summary-label { margin: 0 0 14px; color: #eff6ff; font-size: 13px; font-weight: 800; }
+.portfolio-home .project-summary-rows { margin-top: 14px; }
+.portfolio-home .project-summary-value { font-size: clamp(24px, 2.8vw, 32px); line-height: 1.2; overflow-wrap: anywhere; }
+.portfolio-home .preview-row { align-items: flex-start; }
+.portfolio-home .preview-row span { flex: 0 0 auto; font-size: 13px; }
+.portfolio-home .preview-row strong { min-width: 0; text-align: right; font-size: 14px; word-break: keep-all; overflow-wrap: anywhere; }
+.portfolio-home #capabilities .card-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.portfolio-home #capabilities .section-heading h2, .portfolio-home .about-heading h2 { white-space: normal; }
+.portfolio-home #capabilities .info-card { cursor: default; }
+.portfolio-home #capabilities .info-card .capability-keywords { overflow-wrap: anywhere; }
+.portfolio-home .project-content .section-kicker { margin-top: 0; }
+.portfolio-home .project-content h2 { overflow-wrap: anywhere; }
+.portfolio-home .secondary-work a, .career-page .career-project-link { color: var(--blue-deep); font-weight: 800; text-decoration: underline; text-underline-offset: 4px; }
+.portfolio-home .contact-actions { max-width: 340px; }
+.portfolio-home section[id], .career-page section[id] { scroll-margin-top: 150px; }
+.portfolio-home a:focus-visible, .career-page a:focus-visible, .career-page button:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
+.portfolio-home .project-actions a:focus-visible, .portfolio-home .contact-actions a:focus-visible { outline-color: #ffffff; }
+.career-page .career-project-link { display: inline-block; margin-top: 18px; }
+.career-page .career-experience-card { min-height: 0; }
+.career-page #experience .career-experience-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media screen and (max-width: 920px) {
+  .portfolio-home #capabilities .card-grid, .career-page #experience .career-experience-grid { grid-template-columns: 1fr; }
+  .portfolio-home .contact-actions { max-width: none; justify-content: flex-start; }
+}
+@media screen and (max-width: 720px) {
+  .portfolio-home .section { padding: 54px 0; }
+  .portfolio-home .hero-grid { gap: 32px; }
+  .portfolio-home .project-card { gap: 24px; }
+  .portfolio-home .preview-row { flex-wrap: wrap; gap: 6px 12px; }
+  .portfolio-home .preview-row strong { text-align: left; }
+  .career-page section[id] { scroll-margin-top: 210px; }
+}
+@media screen and (max-width: 420px) {
+  .portfolio-home .project-card, .portfolio-home .contact-card { padding: 22px; }
+  .portfolio-home .dashboard-preview { padding: 14px; }
+  .portfolio-home .hero h1 { font-size: 32px; }
+}
+@media print {
+  .portfolio-home #capabilities .card-grid, .career-page #experience .career-experience-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  .portfolio-home .featured-project-stack { gap: 12px; }
+  .career-page .career-hero { padding-top: 0 !important; }
+  .career-page .career-experience-card, .career-page .career-growth-card, .career-page .career-focus-card { padding: 14px !important; min-height: 0 !important; }
+  .career-page .career-experience-card h3, .career-page .career-growth-card h3 { font-size: 16px; }
+  .career-page .career-experience-card p, .career-page .career-growth-card p, .career-page .career-project-link { font-size: 12px; }
+  .career-page .career-experience-card strong { margin-top: 10px; padding-top: 8px; font-size: 11px; }
+  .career-page .career-focus-grid { margin-top: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html:has(body.portfolio-home), html:has(body.career-page) { scroll-behavior: auto; }
+  .portfolio-home *, .career-page * { transition: none !important; }
+}
